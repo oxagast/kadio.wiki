@@ -28,5 +28,5 @@ You should see the Addon be sucessfully installed:
 Now pick it from the Music Addons list!
 ![Pick Kadio](https://raw.githubusercontent.com/oxagast/kadio/master/script.kadio/screenshots/screenshot007.png)
 
-After selecting your frequency in two parts (first part base station, then whats after the decimal), wait a couple seconds for the buffer to fill, and you should have FM radio:!
+After selecting your frequency in two parts (first part base station, then whats after the decimal), wait a couple seconds for the buffer to fill, and you should have FM radio!
 ![FM Radio playing](https://raw.githubusercontent.com/oxagast/kadio/master/script.kadio/screenshots/screenshot009.png)
